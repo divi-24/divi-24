@@ -192,37 +192,44 @@
     {
       "label": "Peerlist",
       "url": "https://peerlist.io/divi_2405",
-      "handle": "divi_2405"
+      "handle": "divi_2405",
+      "badge": "assets/social/peerlist.svg"
     },
     {
       "label": "X",
       "url": "https://x.com/Divi_2405",
-      "handle": "@Divi_2405"
+      "handle": "@Divi_2405",
+      "badge": "assets/social/x.svg"
     },
     {
       "label": "DEV Community",
       "url": "https://dev.to/divi-2405",
-      "handle": "divi-2405"
+      "handle": "divi-2405",
+      "badge": "assets/social/devdotto.svg"
     },
     {
       "label": "Medium",
       "url": "https://medium.com/@divi2749",
-      "handle": "@divi2749"
+      "handle": "@divi2749",
+      "badge": "assets/social/medium.svg"
     },
     {
       "label": "Substack",
       "url": "https://substack.com/@divi24",
-      "handle": "@divi24"
+      "handle": "@divi24",
+      "badge": "assets/social/substack.svg"
     },
     {
       "label": "Reddit",
       "url": "https://www.reddit.com/user/Divi_2409/",
-      "handle": "u/Divi_2409"
+      "handle": "u/Divi_2409",
+      "badge": "assets/social/reddit.svg"
     },
     {
       "label": "Product Hunt",
       "url": "https://www.producthunt.com/@divi_2405",
-      "handle": "@divi_2405"
+      "handle": "@divi_2405",
+      "badge": "assets/social/producthunt.svg"
     }
   ],
   "writing": [

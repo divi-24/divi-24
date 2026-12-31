@@ -552,9 +552,14 @@ def main():
     for i, channel in enumerate(cfg["channels"][:4], 1):
         panel(f"channel-{i:02d}", render_channel(i, channel),
               f'{channel["label"]}: {channel["handle"]}', channel["url"], width="24%", newline=False)
-    readme += ['</p>', '', '<p align="center">',
-               ' · '.join(f'<a href="{esc(ch["url"])}">{esc(ch["label"])}</a>' for ch in cfg["channels"][4:]),
-               '</p>', '', '<p align="center">']
+    readme += ['</p>', '', '<p align="center">']
+    for channel in cfg["channels"][4:]:
+        label = esc(channel["label"])
+        content = label
+        if channel.get("badge"):
+            content = f'<img src="{esc(channel["badge"])}" alt="{label}" height="28" />'
+        readme.append(f'<a href="{esc(channel["url"])}" title="{label}">{content}</a>')
+    readme += ['</p>', '', '<p align="center">']
     panel("footer", render_footer(), "End of file — build with care, ship with courage")
     readme += ['</p>', '']
     (ROOT / "README.md").write_text("\n".join(readme), encoding="utf-8")

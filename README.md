@@ -67,7 +67,13 @@
 </p>
 
 <p align="center">
-<a href="https://peerlist.io/divi_2405">Peerlist</a> · <a href="https://x.com/Divi_2405">X</a> · <a href="https://dev.to/divi-2405">DEV Community</a> · <a href="https://medium.com/@divi2749">Medium</a> · <a href="https://substack.com/@divi24">Substack</a> · <a href="https://www.reddit.com/user/Divi_2409/">Reddit</a> · <a href="https://www.producthunt.com/@divi_2405">Product Hunt</a>
+<a href="https://peerlist.io/divi_2405" title="Peerlist"><img src="assets/social/peerlist.svg" alt="Peerlist" height="28" /></a>
+<a href="https://x.com/Divi_2405" title="X"><img src="assets/social/x.svg" alt="X" height="28" /></a>
+<a href="https://dev.to/divi-2405" title="DEV Community"><img src="assets/social/devdotto.svg" alt="DEV Community" height="28" /></a>
+<a href="https://medium.com/@divi2749" title="Medium"><img src="assets/social/medium.svg" alt="Medium" height="28" /></a>
+<a href="https://substack.com/@divi24" title="Substack"><img src="assets/social/substack.svg" alt="Substack" height="28" /></a>
+<a href="https://www.reddit.com/user/Divi_2409/" title="Reddit"><img src="assets/social/reddit.svg" alt="Reddit" height="28" /></a>
+<a href="https://www.producthunt.com/@divi_2405" title="Product Hunt"><img src="assets/social/producthunt.svg" alt="Product Hunt" height="28" /></a>
 </p>
 
 <p align="center">
