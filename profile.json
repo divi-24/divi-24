@@ -1,5 +1,5 @@
 {
-  "_readme": "Edit this file, then run python3 scripts/update_profile.py. Coding statistics come from assets/data/coding-profiles.json; the saved date is displayed.",
+  "_readme": "Edit this file, then run python3 scripts/update_profile.py. Run python3 scripts/fetch_stats.py first to refresh coding statistics. GitHub Actions updates daily; each source displays its own last-success date.",
   "identity": {
     "name": "DEEPAK GUPTA",
     "file_no": "24",

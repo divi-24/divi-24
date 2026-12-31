@@ -2,6 +2,7 @@
 """Render Deepak Gupta's README from profile.json and the saved coding snapshot.
 
 Run: python3 scripts/update_profile.py
+Refresh data first: python3 scripts/fetch_stats.py
 Requires Pillow (python3 -m pip install -r scripts/requirements.txt).
 Rendering is offline; statistics retain the date of their source snapshot.
 Visual helpers adapted from the user-supplied SidhaarthShree07-main reference.
@@ -442,12 +443,19 @@ def render_row(index, item, kind="PROJECT"):
     return blk_doc(1200, height, "".join(body), item["title"], hair_bottom=True)
 
 
+def snapshot_label(snapshot, source):
+    entry = snapshot[source]
+    date = entry.get("refreshedAt", snapshot["refreshedAt"])[:10]
+    status = "CACHED" if entry.get("error") else "UPDATED"
+    return f"{status} / {date}"
+
+
 def render_activity(snapshot):
     gh = snapshot["github"]["data"]
-    date = snapshot["refreshedAt"][:10]
+    date = snapshot["github"].get("refreshedAt", snapshot["refreshedAt"])[:10]
     days = gh["contributionCalendar"]
     body = [text(60, 52, "GITHUB / DIVI-24", "t11 dim"),
-            text(1140, 52, f"SAVED SNAPSHOT / {date}", "t11 dim", "end")]
+            text(1140, 52, snapshot_label(snapshot, "github"), "t11 dim", "end")]
     dots, _, _ = dot_text(num(gh["contributionsLastYear"]), cap=82, pitch=6.5)
     body.append(dots_svg(dots, 56, 82, FG, col_groups=13))
     body.append(text(60, 205, "CONTRIBUTIONS / PRECEDING YEAR", "t11 mid"))
@@ -501,7 +509,7 @@ def main():
         panel(f"section-{number:02d}", render_section(number, label, note),
               f"{number:02d} {label.title()} — {note.lower()}")
 
-    panel("header", render_header(cfg, snapshot["refreshedAt"][:10]),
+    panel("header", render_header(cfg, snapshot["github"].get("refreshedAt", snapshot["refreshedAt"])[:10]),
           "Deepak Gupta / divi-24 — product thinker, frontend builder, systems shaper. Delhi, India. I build the full journey: the idea, the interface, the code, the launch.")
     section(1, "FIELD RECORD", "PRODUCTS / PEOPLE / SYSTEMS")
     for i, item in enumerate(cfg["experience"], 1):
@@ -510,7 +518,7 @@ def main():
 
     section(2, "GITHUB ACTIVITY", "PUBLIC CONTRIBUTIONS")
     panel("github", render_activity(snapshot),
-          f'GitHub activity for divi-24. Saved snapshot: {snapshot["refreshedAt"][:10]}.',
+          f'GitHub activity for divi-24. {snapshot_label(snapshot, "github")}.',
           snapshot["profiles"]["github"]["url"])
 
     section(3, "SELECTED BUILDS", "IDEA → INTERFACE → IMPACT")
@@ -522,7 +530,7 @@ def main():
     panel("toolkit", render_toolkit(cfg),
           "; ".join(f'{category}: {", ".join(items)}' for category, items in cfg["toolkit"]))
 
-    section(5, "PROBLEM SOLVING", f'SNAPSHOT / {snapshot["refreshedAt"][:10]}')
+    section(5, "PROBLEM SOLVING", "PUBLIC CODING PROFILES")
     lc, cf, cc = (snapshot[key]["data"] for key in ("leetcode", "codeforces", "codechef"))
     coding = [
         {"title": f'LeetCode / {lc["username"]}', "url": lc["url"],
@@ -532,8 +540,10 @@ def main():
         {"title": f'CodeChef / {cc["username"]}', "url": cc["url"],
          "description": f'{cc["totalProblemsSolved"]} problems solved · Rating {cc["currentRating"]} / best {cc["highestRating"]}'}]
     for i, item in enumerate(coding, 1):
-        panel(f"coding-{i:02d}", render_row(i, item, "PRACTICE"),
-              f'{item["title"]}: {item["description"]}', item["url"])
+        source = ("leetcode", "codeforces", "codechef")[i - 1]
+        label = snapshot_label(snapshot, source)
+        panel(f"coding-{i:02d}", render_row(i, item, f"PRACTICE / {label}"),
+              f'{item["title"]}: {item["description"]}. {label}.', item["url"])
 
     section(6, "RECOGNITION", "LEARNING / OPEN SOURCE")
     readme += ['</p>', '', '<p align="center">']
