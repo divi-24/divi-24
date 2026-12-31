@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="116" viewBox="0 0 1200 116" role="img" aria-label="Open source / Guest talk"><title>Open source / Guest talk</title><style>
+text{font-family:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;fill:#ecebe6;}
+.dim{fill:#7d7c77} .mid{fill:#b9b8b2} .faint{fill:#3b3b38}
+.t11{font-size:11px;letter-spacing:1.6px} .t13{font-size:13px;letter-spacing:1.8px}
+.t15{font-size:15px;letter-spacing:1.2px} .t18{font-size:18px;letter-spacing:1px}
+.in{opacity:1}
+@keyframes in{from{opacity:0}to{opacity:1}}
+.wave{animation:wave 3.4s ease-in-out infinite both}
+@keyframes wave{0%,100%{opacity:.22}50%{opacity:1}}
+.blink{animation:blink 2.4s steps(1) infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important} animate,animateMotion,animateTransform{display:none}}
+</style><path d="M0 0 H1200 V116 H0 V0 Z" fill="#0e0e0d"/><path d="M.5 0 V116 M1199.5 0 V116 M0 115.5 H1200" stroke="#232321" stroke-width="1" fill="none"/><text x="60" y="38" class="t11 dim">TRANSMISSION / 02</text><text x="60" y="72" class="t18" style="font-size:24px;letter-spacing:.2px">Open source / Guest talk</text><text x="60" y="104" class="t15 mid" style="font-size:17px;letter-spacing:0">Guest speaker on open source and contributions at Data Science Club, VIT Bhopal</text><text x="1140" y="72" class="t18" text-anchor="end">↗</text></svg>

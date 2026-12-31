@@ -1,0 +1,325 @@
+{
+  "_readme": "Edit this file, then run python3 scripts/update_profile.py. Coding statistics come from assets/data/coding-profiles.json; the saved date is displayed.",
+  "identity": {
+    "name": "DEEPAK GUPTA",
+    "file_no": "24",
+    "role": "PRODUCT / FRONTEND / SYSTEMS",
+    "lines": [
+      "PRODUCT THINKER",
+      "FRONTEND BUILDER",
+      "SYSTEMS SHAPER",
+      "DELHI, INDIA"
+    ],
+    "coords": [
+      "DELHI, IN",
+      "@DIVI-24"
+    ],
+    "loop": [
+      "LISTEN",
+      "MAP",
+      "PROTOTYPE",
+      "POLISH",
+      "SHIP",
+      "LEARN"
+    ],
+    "motto": "TURNING FUZZY IDEAS INTO USEFUL, HUMAN PRODUCTS",
+    "brief": [
+      "I build the full journey: the idea, the interface, the code, the launch.",
+      "Useful products. Intentional systems. A little something memorable."
+    ]
+  },
+  "projects": [
+    {
+      "title": "SheSync",
+      "description": "AI-aware menstrual-health support for personalized care, education, and community.",
+      "url": "https://shesync-rouge.vercel.app/"
+    },
+    {
+      "title": "IGDTUW 3D Map",
+      "description": "Interactive 3D campus exploration for wayfinding and digital storytelling.",
+      "url": "https://igdtuw-map.vercel.app/"
+    },
+    {
+      "title": "GitSee",
+      "description": "Discover, score, compare, and understand public GitHub repositories.",
+      "url": "https://gitsee-beta.vercel.app/"
+    },
+    {
+      "title": "Thrive",
+      "description": "Collaboration space for developers, designers, and innovators solving hackathon challenges.",
+      "url": "https://thrve-hack.vercel.app/"
+    },
+    {
+      "title": "Kisaan Setu",
+      "description": "Market information, agricultural resources, and expert guidance for farmers.",
+      "url": "https://kisaan-setu-f.vercel.app/"
+    },
+    {
+      "title": "ResQPlate",
+      "description": "Connect restaurants and food businesses with local charities to rescue surplus food.",
+      "url": "https://resqplate.vercel.app/"
+    },
+    {
+      "title": "Divios",
+      "description": "Creator portfolio platform built around 3D elements and expressive motion.",
+      "url": "https://divios.vercel.app/"
+    },
+    {
+      "title": "InnerBloom",
+      "description": "Mental-wellness space for reflection, resources, and supportive community.",
+      "url": "https://innerbloom.vercel.app/"
+    },
+    {
+      "title": "Quake",
+      "description": "Earthquake awareness, real-time information, alerts, and safety guidance.",
+      "url": "https://quake-sigma.vercel.app/"
+    },
+    {
+      "title": "Disaster Management",
+      "description": "Community preparedness, response information, and connected disaster support.",
+      "url": "https://dm-two-pi.vercel.app/"
+    },
+    {
+      "title": "Mapify",
+      "description": "Local discovery through maps, reviews, and community-shared experiences.",
+      "url": "https://mapp-roan.vercel.app/"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Product strategy & leadership",
+      "description": "Former Chief Marketing Officer at Dropp Services Pvt. Ltd."
+    },
+    {
+      "title": "Mentorship / 200+ learners",
+      "description": "Best Mentor at SSSC by TechNeeds, IGDTUW."
+    },
+    {
+      "title": "Open-source leadership",
+      "description": "Project Admin at GirlScript Summer of Code and Social Summer of Code."
+    },
+    {
+      "title": "Hack’n’Solve / Top 11 team",
+      "description": "Devcation 2025 — hackathon building and shipping."
+    },
+    {
+      "title": "Community & contributions",
+      "description": "Open-source contributor, speaker, mentor, and hackathon builder."
+    }
+  ],
+  "toolkit": [
+    [
+      "FRONTEND",
+      [
+        "React",
+        "Next.js",
+        "Tailwind CSS",
+        "Three.js",
+        "React Three Fiber",
+        "Flutter"
+      ]
+    ],
+    [
+      "LANGUAGES",
+      [
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "Java",
+        "C++",
+        "Go",
+        "Dart"
+      ]
+    ],
+    [
+      "BACKEND",
+      [
+        "Node.js",
+        "NestJS",
+        "Express",
+        "REST APIs"
+      ]
+    ],
+    [
+      "DATA STORES",
+      [
+        "MongoDB",
+        "MySQL",
+        "Firebase"
+      ]
+    ],
+    [
+      "BUILD / DESIGN",
+      [
+        "Git",
+        "GitHub",
+        "Postman",
+        "Figma",
+        "Vercel"
+      ]
+    ],
+    [
+      "PRODUCT",
+      [
+        "Product strategy",
+        "System design",
+        "Interaction design",
+        "Mentorship"
+      ]
+    ]
+  ],
+  "channels": [
+    {
+      "label": "Portfolio",
+      "url": "https://diviii.vercel.app/",
+      "handle": "diviii.vercel.app"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/deepak2405",
+      "handle": "in/deepak2405"
+    },
+    {
+      "label": "Email",
+      "handle": "divi2749@gmail.com",
+      "url": "mailto:divi2749@gmail.com"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/divi-24",
+      "handle": "divi-24"
+    },
+    {
+      "label": "Peerlist",
+      "url": "https://peerlist.io/divi_2405",
+      "handle": "divi_2405"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com/Divi_2405",
+      "handle": "@Divi_2405"
+    },
+    {
+      "label": "DEV Community",
+      "url": "https://dev.to/divi-2405",
+      "handle": "divi-2405"
+    },
+    {
+      "label": "Medium",
+      "url": "https://medium.com/@divi2749",
+      "handle": "@divi2749"
+    },
+    {
+      "label": "Substack",
+      "url": "https://substack.com/@divi24",
+      "handle": "@divi24"
+    },
+    {
+      "label": "Reddit",
+      "url": "https://www.reddit.com/user/Divi_2409/",
+      "handle": "u/Divi_2409"
+    },
+    {
+      "label": "Product Hunt",
+      "url": "https://www.producthunt.com/@divi_2405",
+      "handle": "@divi_2405"
+    }
+  ],
+  "writing": [
+    {
+      "title": "SheSync podcast: building accessible menstrual-health technology",
+      "url": "https://www.youtube.com/watch?v=MqH9bZNVUbQ",
+      "label": "SheSync / Podcast"
+    },
+    {
+      "title": "Guest speaker on open source and contributions at Data Science Club, VIT Bhopal",
+      "url": "https://youtube.com/live/xnOeJgy-sK8?si=8x1LD1PLGDodyiG9",
+      "label": "Open source / Guest talk"
+    },
+    {
+      "title": "System-design notes and product thinking on Medium",
+      "url": "https://medium.com/@divi2749",
+      "label": "System design / Notes"
+    },
+    {
+      "title": "Why Leaves Are Better Than Human Beings on Amazon",
+      "url": "https://www.amazon.com/dp/B0GXMVZ8MQ",
+      "label": "Why Leaves Are Better Than Human Beings"
+    },
+    {
+      "title": "You Are The Product on Amazon",
+      "url": "https://www.amazon.com/dp/B0H83DFRFX",
+      "label": "You Are The Product"
+    }
+  ],
+  "badges": [
+    {
+      "src": "./assets/mckinsey-forward.png",
+      "alt": "McKinsey Forward Program badge"
+    },
+    {
+      "src": "./assets/gssoc-adventurer.png",
+      "alt": "GSSoC Adventurer badge"
+    },
+    {
+      "src": "./assets/gssoc-explorer.png",
+      "alt": "GSSoC Explorer badge"
+    },
+    {
+      "src": "./assets/gssoc-trailblazer.png",
+      "alt": "GSSoC Trailblazer badge"
+    },
+    {
+      "src": "./assets/gssoc-innovator.png",
+      "alt": "GSSoC Innovator badge"
+    },
+    {
+      "src": "./assets/gssoc-conqueror.png",
+      "alt": "GSSoC Conqueror badge"
+    },
+    {
+      "src": "./assets/gssoc-champion.png",
+      "alt": "GSSoC Champion badge"
+    },
+    {
+      "src": "./assets/gssoc-summit-seeker.png",
+      "alt": "GSSoC Summit Seeker badge"
+    },
+    {
+      "src": "./assets/ssoc-badge-1.jpg",
+      "alt": "Social Summer of Code badge"
+    },
+    {
+      "src": "./assets/ssoc-badge-2.jpg",
+      "alt": "Social Summer of Code badge"
+    },
+    {
+      "src": "./assets/ssoc-badge-3.jpg",
+      "alt": "Social Summer of Code badge"
+    },
+    {
+      "src": "./assets/hacktoberfest-1.png",
+      "alt": "Hacktoberfest badge"
+    },
+    {
+      "src": "./assets/hacktoberfest-2.png",
+      "alt": "Hacktoberfest badge"
+    },
+    {
+      "src": "./assets/hacktoberfest-3.png",
+      "alt": "Hacktoberfest badge"
+    },
+    {
+      "src": "./assets/hacktoberfest-4.png",
+      "alt": "Hacktoberfest badge"
+    },
+    {
+      "src": "./assets/hacktoberfest-5.png",
+      "alt": "Hacktoberfest badge"
+    },
+    {
+      "src": "./assets/hacktoberfest-6.png",
+      "alt": "Hacktoberfest badge"
+    }
+  ]
+}
