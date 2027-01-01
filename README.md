@@ -2,7 +2,7 @@
 <!-- Visual layout adapted from the supplied SidhaarthShree07-main reference. -->
 
 <p align="center">
-<img src="assets/profile/header.svg?v=ed19669a" width="100%" alt="Deepak Gupta / divi-24 — product thinker, frontend builder, systems shaper. Delhi, India. I build the full journey: the idea, the interface, the code, the launch." /><br />
+<img src="assets/profile/header.svg?v=03da59c1" width="100%" alt="Deepak Gupta / divi-24 — product thinker, frontend builder, systems shaper. Delhi, India. I build the full journey: the idea, the interface, the code, the launch." /><br />
 <img src="assets/profile/section-01.svg?v=969e9f3c" width="100%" alt="01 Field Record — products / people / systems" /><br />
 <img src="assets/profile/record-01.svg?v=ab5fc3d8" width="100%" alt="Product strategy &amp; leadership: Former Chief Marketing Officer at Dropp Services Pvt. Ltd." /><br />
 <img src="assets/profile/record-02.svg?v=c5720729" width="100%" alt="Mentorship / 200+ learners: Best Mentor at SSSC by TechNeeds, IGDTUW." /><br />
@@ -10,7 +10,7 @@
 <img src="assets/profile/record-04.svg?v=f379fe65" width="100%" alt="Hack’n’Solve / Top 11 team: Devcation 2025 — hackathon building and shipping." /><br />
 <img src="assets/profile/record-05.svg?v=a37123bb" width="100%" alt="Community &amp; contributions: Open-source contributor, speaker, mentor, and hackathon builder." /><br />
 <img src="assets/profile/section-02.svg?v=be9b13e1" width="100%" alt="02 Github Activity — public contributions" /><br />
-<a href="https://github.com/divi-24"><img src="assets/profile/github.svg?v=83a23fb7" width="100%" alt="GitHub activity for divi-24. UPDATED / 2026-12-31." /></a><br />
+<a href="https://github.com/divi-24"><img src="assets/profile/github.svg?v=4fc708da" width="100%" alt="GitHub activity for divi-24. UPDATED / 2027-01-01." /></a><br />
 <img src="assets/profile/section-03.svg?v=56a7381e" width="100%" alt="03 Selected Builds — idea → interface → impact" /><br />
 <a href="https://shesync-rouge.vercel.app/"><img src="assets/profile/project-01.svg?v=2f34c4fe" width="100%" alt="SheSync: AI-aware menstrual-health support for personalized care, education, and community." /></a><br />
 <a href="https://igdtuw-map.vercel.app/"><img src="assets/profile/project-02.svg?v=6f40df58" width="100%" alt="IGDTUW 3D Map: Interactive 3D campus exploration for wayfinding and digital storytelling." /></a><br />
@@ -26,9 +26,9 @@
 <img src="assets/profile/section-04.svg?v=7f15b98b" width="100%" alt="04 Toolkit — craft / code / delivery" /><br />
 <img src="assets/profile/toolkit.svg?v=89671bd0" width="100%" alt="FRONTEND: React, Next.js, Tailwind CSS, Three.js, React Three Fiber, Flutter; LANGUAGES: JavaScript, TypeScript, Python, Java, C++, Go, Dart; BACKEND: Node.js, NestJS, Express, REST APIs; DATA STORES: MongoDB, MySQL, Firebase; BUILD / DESIGN: Git, GitHub, Postman, Figma, Vercel; PRODUCT: Product strategy, System design, Interaction design, Mentorship" /><br />
 <img src="assets/profile/section-05.svg?v=9a1170f3" width="100%" alt="05 Problem Solving — public coding profiles" /><br />
-<a href="https://leetcode.com/u/divi_2405/"><img src="assets/profile/coding-01.svg?v=6cc4e8f6" width="100%" alt="LeetCode / divi_2405: 271 solved · 61 easy / 129 medium / 81 hard. UPDATED / 2026-12-31." /></a><br />
-<a href="https://codeforces.com/profile/Divi-2405"><img src="assets/profile/coding-02.svg?v=675056a7" width="100%" alt="Codeforces / Divi-2405: 57 problems solved · Newbie. UPDATED / 2026-12-31." /></a><br />
-<a href="https://www.codechef.com/users/divi_2405"><img src="assets/profile/coding-03.svg?v=ce7a0b8a" width="100%" alt="CodeChef / divi_2405: 101 problems solved · Rating 1450 / best 1450. UPDATED / 2026-12-31." /></a><br />
+<a href="https://leetcode.com/u/divi_2405/"><img src="assets/profile/coding-01.svg?v=3bfaf21f" width="100%" alt="LeetCode / divi_2405: 271 solved · 61 easy / 129 medium / 81 hard. UPDATED / 2027-01-01." /></a><br />
+<a href="https://codeforces.com/profile/Divi-2405"><img src="assets/profile/coding-02.svg?v=83c4c420" width="100%" alt="Codeforces / Divi-2405: 57 problems solved · Newbie. UPDATED / 2027-01-01." /></a><br />
+<a href="https://www.codechef.com/users/divi_2405"><img src="assets/profile/coding-03.svg?v=f72a1513" width="100%" alt="CodeChef / divi_2405: 102 problems solved · Rating 1450 / best 1450. UPDATED / 2027-01-01." /></a><br />
 <img src="assets/profile/section-06.svg?v=b48d2790" width="100%" alt="06 Recognition — learning / open source" /><br />
 </p>
 
